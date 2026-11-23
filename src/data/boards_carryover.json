@@ -6338,6 +6338,35 @@
     "specs_from_year": 2026
   },
   {
+    "brand": "HOLIDAY",
+    "model": "POP LIVE",
+    "year": 2027,
+    "price": 62700,
+    "available_lengths": [
+      139,
+      143,
+      147,
+      150,
+      151,
+      153,
+      155
+    ],
+    "flex": 4,
+    "shape": "hybrid_camber",
+    "riding_type": "gratri",
+    "gender": "unisex",
+    "style_scores": {
+      "ground_tricks": 8,
+      "park": 7,
+      "carving": 5,
+      "run_tricks": 6,
+      "powder": 3
+    },
+    "image_url": "",
+    "url": "",
+    "specs_from_year": 2026
+  },
+  {
     "brand": "JONES",
     "model": "Aviator 2.0",
     "year": 2027,
@@ -10783,6 +10812,35 @@
   },
   {
     "brand": "NIDECKER",
+    "model": "Sensor",
+    "year": 2027,
+    "flex": 5,
+    "shape": "hybrid_camber",
+    "available_lengths": [
+      139,
+      143,
+      147,
+      150,
+      153,
+      156,
+      159
+    ],
+    "price": 77000,
+    "image_url": "",
+    "url": "",
+    "style_scores": {
+      "ground_tricks": 9,
+      "park": 8,
+      "carving": 5,
+      "run_tricks": 5,
+      "powder": 3
+    },
+    "gender": "mens",
+    "riding_type": "park_jib",
+    "specs_from_year": 2026
+  },
+  {
+    "brand": "NIDECKER",
     "model": "Smoke",
     "year": 2027,
     "flex": 9,
@@ -14099,6 +14157,94 @@
     },
     "gender": "womens",
     "riding_type": "freeride",
+    "specs_from_year": 2026
+  },
+  {
+    "brand": "ROSSIGNOL",
+    "model": "After Hours",
+    "year": 2027,
+    "flex": 7,
+    "shape": "hybrid_camber",
+    "available_lengths": [
+      145,
+      149,
+      153,
+      156
+    ],
+    "price": 90000,
+    "image_url": "",
+    "url": "",
+    "style_scores": {
+      "ground_tricks": 4,
+      "park": 4,
+      "carving": 8,
+      "run_tricks": 6,
+      "powder": 7
+    },
+    "gender": "womens",
+    "riding_type": "freeride",
+    "specs_from_year": 2026
+  },
+  {
+    "brand": "ROSSIGNOL",
+    "model": "Juggernaut",
+    "year": 2027,
+    "flex": 9,
+    "shape": "camber",
+    "available_lengths": [
+      149,
+      152,
+      155,
+      157,
+      158,
+      160,
+      161,
+      162,
+      163
+    ],
+    "price": 113300,
+    "image_url": "",
+    "url": "",
+    "style_scores": {
+      "ground_tricks": 2,
+      "park": 8,
+      "carving": 8,
+      "run_tricks": 7,
+      "powder": 2
+    },
+    "gender": "mens",
+    "riding_type": "freestyle",
+    "specs_from_year": 2026
+  },
+  {
+    "brand": "ROSSIGNOL",
+    "model": "One",
+    "year": 2027,
+    "flex": 5,
+    "shape": "hybrid_camber",
+    "available_lengths": [
+      152,
+      153,
+      155,
+      156,
+      157,
+      158,
+      159,
+      161,
+      165
+    ],
+    "price": 93500,
+    "image_url": "",
+    "url": "",
+    "style_scores": {
+      "ground_tricks": 5,
+      "park": 6,
+      "carving": 7,
+      "run_tricks": 8,
+      "powder": 5
+    },
+    "gender": "mens",
+    "riding_type": "allround",
     "specs_from_year": 2026
   },
   {
