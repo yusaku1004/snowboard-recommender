@@ -379,6 +379,33 @@
   },
   {
     "brand": "ACC",
+    "model": "MOVERZ",
+    "year": 2027,
+    "flex": 3,
+    "shape": "double_camber",
+    "available_lengths": [
+      138,
+      144,
+      148,
+      151,
+      154
+    ],
+    "price": 68200,
+    "image_url": "",
+    "url": "",
+    "style_scores": {
+      "ground_tricks": 9,
+      "park": 5,
+      "carving": 3,
+      "run_tricks": 5,
+      "powder": 4
+    },
+    "gender": "unisex",
+    "riding_type": "gratri",
+    "specs_from_year": 2026
+  },
+  {
+    "brand": "ACC",
     "model": "NUDE",
     "year": 2027,
     "flex": 3,
@@ -798,6 +825,31 @@
     },
     "gender": "mens",
     "riding_type": "allround",
+    "specs_from_year": 2026
+  },
+  {
+    "brand": "ARBOR",
+    "model": "A-Frame",
+    "year": 2027,
+    "flex": 7,
+    "shape": "hybrid_camber",
+    "available_lengths": [
+      155,
+      158,
+      161
+    ],
+    "price": 82500,
+    "image_url": "",
+    "url": "",
+    "style_scores": {
+      "ground_tricks": 3,
+      "park": 3,
+      "carving": 6,
+      "run_tricks": 6,
+      "powder": 9
+    },
+    "gender": "mens",
+    "riding_type": "powder",
     "specs_from_year": 2026
   },
   {
@@ -4191,6 +4243,34 @@
       "powder": 4
     },
     "gender": "womens",
+    "riding_type": "allround",
+    "specs_from_year": 2026
+  },
+  {
+    "brand": "ELAN",
+    "model": "SPIKE",
+    "year": 2027,
+    "flex": 5,
+    "shape": "hybrid_camber",
+    "available_lengths": [
+      142,
+      146,
+      150,
+      153,
+      155,
+      157
+    ],
+    "price": 74800,
+    "image_url": "",
+    "url": "",
+    "style_scores": {
+      "ground_tricks": 6,
+      "park": 5,
+      "carving": 6,
+      "run_tricks": 7,
+      "powder": 4
+    },
+    "gender": "unisex",
     "riding_type": "allround",
     "specs_from_year": 2026
   },
@@ -16976,6 +17056,32 @@
     "specs_from_year": 2026
   },
   {
+    "brand": "TORQREX",
+    "model": "WYVERN",
+    "year": 2027,
+    "flex": 6,
+    "shape": "hybrid_camber",
+    "available_lengths": [
+      150,
+      153,
+      156,
+      159
+    ],
+    "price": 115500,
+    "image_url": "",
+    "url": "",
+    "style_scores": {
+      "ground_tricks": 5,
+      "park": 6,
+      "carving": 8,
+      "run_tricks": 7,
+      "powder": 6
+    },
+    "gender": "mens",
+    "riding_type": "freeride",
+    "specs_from_year": 2026
+  },
+  {
     "brand": "TWELVE",
     "model": "ACE",
     "year": 2027,
@@ -17388,6 +17494,56 @@
     },
     "gender": "mens",
     "riding_type": "allround",
+    "specs_from_year": 2026
+  },
+  {
+    "brand": "WHITESPACE",
+    "model": "MAAX",
+    "year": 2027,
+    "flex": 7,
+    "shape": "hybrid_camber",
+    "available_lengths": [
+      156,
+      160
+    ],
+    "price": 108900,
+    "image_url": "",
+    "url": "",
+    "style_scores": {
+      "ground_tricks": 3,
+      "park": 4,
+      "carving": 8,
+      "run_tricks": 6,
+      "powder": 7
+    },
+    "gender": "mens",
+    "riding_type": "freeride",
+    "specs_from_year": 2026
+  },
+  {
+    "brand": "WHITESPACE",
+    "model": "MONTANO",
+    "year": 2027,
+    "flex": 6,
+    "shape": "hybrid_camber",
+    "available_lengths": [
+      148,
+      152,
+      155,
+      160
+    ],
+    "price": 137500,
+    "image_url": "",
+    "url": "",
+    "style_scores": {
+      "ground_tricks": 3,
+      "park": 5,
+      "carving": 7,
+      "run_tricks": 6,
+      "powder": 8
+    },
+    "gender": "mens",
+    "riding_type": "freeride",
     "specs_from_year": 2026
   },
   {
