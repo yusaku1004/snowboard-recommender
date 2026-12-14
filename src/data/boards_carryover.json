@@ -3278,6 +3278,34 @@
   },
   {
     "brand": "CARDIFF SNOWCRAFT",
+    "model": "LYNX",
+    "year": 2027,
+    "flex": 5,
+    "shape": "hybrid_camber",
+    "available_lengths": [
+      142,
+      146,
+      149,
+      152,
+      156,
+      159
+    ],
+    "price": 110000,
+    "image_url": "",
+    "url": "",
+    "style_scores": {
+      "ground_tricks": 6,
+      "park": 7,
+      "carving": 5,
+      "run_tricks": 6,
+      "powder": 6
+    },
+    "gender": "unisex",
+    "riding_type": "allround",
+    "specs_from_year": 2026
+  },
+  {
+    "brand": "CARDIFF SNOWCRAFT",
     "model": "POWGODA ENDURO",
     "year": 2027,
     "flex": 7,
@@ -10460,6 +10488,30 @@
   },
   {
     "brand": "NEVER SUMMER",
+    "model": "Proto Type 3",
+    "year": 2027,
+    "flex": 6,
+    "shape": "hybrid_camber",
+    "available_lengths": [
+      154,
+      157
+    ],
+    "price": 88000,
+    "image_url": "",
+    "url": "",
+    "style_scores": {
+      "ground_tricks": 6,
+      "park": 8,
+      "carving": 7,
+      "run_tricks": 7,
+      "powder": 5
+    },
+    "gender": "mens",
+    "riding_type": "allround",
+    "specs_from_year": 2026
+  },
+  {
+    "brand": "NEVER SUMMER",
     "model": "Shaper Twin",
     "year": 2027,
     "flex": 6,
@@ -12542,6 +12594,30 @@
   },
   {
     "brand": "OGASAKA",
+    "model": "XC",
+    "year": 2027,
+    "price": 101200,
+    "available_lengths": [
+      158,
+      162
+    ],
+    "flex": 8,
+    "shape": "camber",
+    "riding_type": "carving",
+    "gender": "mens",
+    "style_scores": {
+      "ground_tricks": 1,
+      "park": 2,
+      "carving": 9,
+      "run_tricks": 4,
+      "powder": 4
+    },
+    "image_url": "",
+    "url": "",
+    "specs_from_year": 2026
+  },
+  {
+    "brand": "OGASAKA",
     "model": "XC LE",
     "year": 2027,
     "flex": 10,
@@ -14267,6 +14343,58 @@
   },
   {
     "brand": "ROSSIGNOL",
+    "model": "Ampage Vol.1",
+    "year": 2027,
+    "flex": 3,
+    "shape": "hybrid_rocker",
+    "available_lengths": [
+      146,
+      151,
+      155,
+      159
+    ],
+    "price": 49500,
+    "image_url": "",
+    "url": "",
+    "style_scores": {
+      "ground_tricks": 6,
+      "park": 6,
+      "carving": 4,
+      "run_tricks": 4,
+      "powder": 3
+    },
+    "gender": "unisex",
+    "riding_type": "allround",
+    "specs_from_year": 2026
+  },
+  {
+    "brand": "ROSSIGNOL",
+    "model": "Evader",
+    "year": 2027,
+    "flex": 3,
+    "shape": "hybrid_rocker",
+    "available_lengths": [
+      149,
+      154,
+      155,
+      159
+    ],
+    "price": 60000,
+    "image_url": "",
+    "url": "",
+    "style_scores": {
+      "ground_tricks": 6,
+      "park": 5,
+      "carving": 4,
+      "run_tricks": 6,
+      "powder": 5
+    },
+    "gender": "mens",
+    "riding_type": "allround",
+    "specs_from_year": 2026
+  },
+  {
+    "brand": "ROSSIGNOL",
     "model": "Juggernaut",
     "year": 2027,
     "flex": 9,
@@ -14325,6 +14453,32 @@
     },
     "gender": "mens",
     "riding_type": "allround",
+    "specs_from_year": 2026
+  },
+  {
+    "brand": "ROSSIGNOL",
+    "model": "Ultraviolet",
+    "year": 2027,
+    "price": 50600,
+    "available_lengths": [
+      140,
+      144,
+      148,
+      152
+    ],
+    "flex": 3,
+    "shape": "hybrid_rocker",
+    "riding_type": "freestyle",
+    "gender": "womens",
+    "style_scores": {
+      "ground_tricks": 6,
+      "park": 6,
+      "carving": 4,
+      "run_tricks": 4,
+      "powder": 3
+    },
+    "image_url": "",
+    "url": "",
     "specs_from_year": 2026
   },
   {
