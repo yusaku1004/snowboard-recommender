@@ -5257,6 +5257,30 @@
   },
   {
     "brand": "GNU",
+    "model": "Free Spirit",
+    "year": 2027,
+    "price": 108900,
+    "available_lengths": [
+      148,
+      153
+    ],
+    "flex": 6,
+    "shape": "camber",
+    "riding_type": "allround",
+    "gender": "womens",
+    "style_scores": {
+      "ground_tricks": 3,
+      "park": 4,
+      "carving": 6,
+      "run_tricks": 6,
+      "powder": 9
+    },
+    "image_url": "",
+    "url": "",
+    "specs_from_year": 2026
+  },
+  {
+    "brand": "GNU",
     "model": "Gloss",
     "year": 2027,
     "flex": 3,
@@ -8542,6 +8566,29 @@
     },
     "image_url": "",
     "url": "",
+    "specs_from_year": 2026
+  },
+  {
+    "brand": "LIB TECH",
+    "model": "Mayhem Libzilla",
+    "year": 2027,
+    "flex": 7,
+    "shape": "hybrid_camber",
+    "available_lengths": [
+      188
+    ],
+    "price": 159500,
+    "image_url": "",
+    "url": "",
+    "style_scores": {
+      "ground_tricks": 1,
+      "park": 1,
+      "carving": 5,
+      "run_tricks": 3,
+      "powder": 10
+    },
+    "gender": "mens",
+    "riding_type": "powder",
     "specs_from_year": 2026
   },
   {
